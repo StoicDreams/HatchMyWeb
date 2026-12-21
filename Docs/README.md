@@ -1,6 +1,6 @@
 # Hatch My Web
 
-[Version: 0.1.45](https://github.com/StoicDreams/HatchMyWeb)
+[Version: 0.1.46](https://github.com/StoicDreams/HatchMyWeb)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
